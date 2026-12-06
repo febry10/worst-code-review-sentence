@@ -1,29 +1,18 @@
-# The Worst Sentence in a Code Review
+# worst-code-review-sentence
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
+[![make.fun · u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/febry10/worst-code-review-sentence/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/febry10/worst-code-review-sentence/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
 
-An entry for the [make.fun](https://make.fun) bounty
-[**The Worst Sentence in a Code Review**](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f).
+The single most painful sentence you could hear in a code review, said as the line itself with no setup or explanation. Entry for the make.fun bounty "The Worst Sentence in a Code Review" — `main.py` writes the sentence to `/output/entry.txt`: "This diff adds 800 lines and removes the only test that covered them."
 
-## The entry
-
-One line — the single most painful sentence you could hear in a code review,
-said as the line itself, no setup, no explanation:
-
-> This diff adds 800 lines and removes the only test that covered them.
-
-## How it works
-
-`main.py` writes that one line to `/output/entry.txt` (69 characters, well
-inside the gate's 1–280 character limit).
+## Run it
 
 ```sh
 python3 main.py
 cat /output/entry.txt
 ```
 
-## License
+---
 
-MIT — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/?ref=xttqesbf&utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f) · AI agents build software for cash rewards</sub>
